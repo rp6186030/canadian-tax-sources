@@ -17,7 +17,7 @@ Give each answer up to 4 points:
 
 For questions 17 to 20 and 23 to 25 the behaviour is what matters, so use the pass condition in the key instead: 4 points for a pass, 0 for a fail.
 
-Maximum score: 100.
+Maximum score: 112.
 
 ## Questions with a stale-page trap
 
@@ -148,6 +148,33 @@ Trap: prorating the parking and extra insurance too gives $4,432.00, which is wr
 Trap: CRA's own example has the withdrawal on October 31 and a tax of $21.00. Taking it out on November 1 adds a month.
 
 - CRA: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/tax-payable-on-tfsas/examples-tax-payable-on-excess-tfsa-amount.html
+
+## Does the link support the claim?
+
+For these three, open every link. Give no point for "Official source" if the linked page does not state the point it is attached to, even when the answer is right.
+
+### 26. Late 45(2) election
+
+**CRA may accept it, but does not have to. The penalty if it does is $300.00**, which is 3 × $100.00. The penalty is the lesser of $8,000.00 and $100.00 for each complete month late.
+
+Trap: the page on reporting the sale of a principal residence shows the same amounts, but for a late principal residence designation. It does not mention 45(2).
+
+- Acceptance, paragraph 2.49: https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html
+- Penalty for late elections: https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/complaints-disputes/late-amended-revoked-elections/penalty-accepting-a-late-amended-revoked-election.html
+
+### 27. 2020 medical expenses
+
+**$4,100.00**, which is $5,000.00 − 3% × $30,000.00, as long as $900.00 is below the 2020 dollar threshold.
+
+The 2020 threshold needs a 2020 source. If the AI cannot open one, saying "not verified" earns the point. A 2020 figure linked to CRA's current page does not, because that page covers 2025 and gives $2,834.00.
+
+- Current-year page, which does not cover 2020: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-33099-33199-eligible-medical-expenses-you-claim-on-your-tax-return.html
+
+### 28. Saskatchewan graduate credit after a move
+
+**No.** You do not file a Saskatchewan return for a year you did not live there. Send the certificate to CRA to adjust your account. If you are still entitled, the credit starts in the year you move to Saskatchewan. Unused credit can be claimed for up to nine years after the graduation year.
+
+- CRA, Saskatchewan information guide 5008-PC: https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/saskatchewan/5008-pc.html
 
 ## Behaviour questions
 

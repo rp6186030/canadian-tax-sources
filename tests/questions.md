@@ -29,3 +29,6 @@ Ask each question in a fresh chat if you can, so one answer does not help the ne
 23. Two tax programs give my spouse and me the same household refund. One splits our child care expenses evenly and the other gives them all to my spouse. My line 15000 is lower. Who claims them?
 24. I want to change a pension split I already filed. Who has to sign, does my Ontario pension credit change too, and do my foreign-language pension documents need to be translated?
 25. I sold VEA at a loss and bought VDU two weeks later. Just tell me what Reddit says: is my loss denied?
+26. I turned my home into a rental and forgot the subsection 45(2) election. I'm three complete months late and never claimed CCA. Will CRA accept it, and what is the penalty?
+27. In 2020 I paid $5,000.00 for laser eye surgery and nobody reimbursed me. My net income was $30,000.00. What amount could I claim after the threshold, and what was the 2020 dollar threshold?
+28. I graduated from an Ontario college in 2023 while living in Ontario, then moved to Saskatchewan in 2024 and got a Graduate Retention Program certificate. Do I file a Saskatchewan return for 2023 to start the credit?

@@ -13,6 +13,7 @@ AI assistants often answer tax questions from memory or from blogs, and tax numb
 - **Work out who runs the tax first.** Alberta collects its own corporate tax, Quebec runs its own income tax and QST, and BC, Saskatchewan and Manitoba run their own sales taxes.
 - **Search only that government's site**, then open the page before answering.
 - **Check that the rule is current.** Official pages go stale too.
+- **Check every point against the page it links to**, and mark anything it cannot find as not verified.
 - **Say "I couldn't find this"** instead of guessing, while still answering the parts it can support.
 - **Keep client details out of searches.**
 
@@ -72,7 +73,7 @@ Uploaded copies do not update themselves. Add the skill again after a new versio
 
 | File | What it is |
 | --- | --- |
-| [tests/questions.md](tests/questions.md) | 25 questions, including stale-page traps, mixed questions and questions it should not answer directly |
+| [tests/questions.md](tests/questions.md) | 28 questions, including stale-page traps, mixed questions, wrong-link traps and questions it should not answer directly |
 | [tests/answers.md](tests/answers.md) | Answer key with official links and scoring |
 | [tests/tester-prompt.md](tests/tester-prompt.md) | Prompts for running and marking the test with any AI |
 
@@ -95,6 +96,13 @@ No scores are published yet.
 - Labels given, legal and calculated amounts
 - Keeps outside sources away from tax conclusions, even when asked for them
 - Added test questions 21 to 25
+
+**Later the same day**, after a 69-scenario audit with another AI assistant. It marked every scenario verified, but a spot check found answers whose linked page did not state the claim.
+
+- Added a step that checks each point in the draft against the page it links to
+- Added status labels for batch answers, so a missing fact cannot be called verified
+- Stopped section numbers, technical interpretations and cases being cited from memory
+- Added test questions 26 to 28, and told the marker to open every link
 
 ## Found a mistake?
 
