@@ -23,9 +23,26 @@ Two examples found while building it, in December 2026:
 
 ## Install
 
-**Claude app:** zip the `skills/canadian-tax-sources` folder, then upload it as a skill in Claude's settings.
+Web search must be turned on in whichever app you use. Menus were checked in December 2026 and may move.
 
-**Claude Code:**
+### Chat apps
+
+| App | How to add it |
+| --- | --- |
+| Claude | Plugins (or Customize > Skills) > Add, then upload [canadian-tax-sources.zip](dist/canadian-tax-sources.zip) |
+| Gemini | Customize > Skills > Create > Upload, then choose [SKILL.md](skills/canadian-tax-sources/SKILL.md). Use the file, not the zip |
+| ChatGPT (Business, Enterprise, Healthcare, Edu) | Skills > Add > Upload from your computer, then choose the zip |
+| ChatGPT (other plans) and any other assistant | Paste the text of SKILL.md into project or custom instructions, or the start of a chat |
+
+### Coding tools
+
+With Node.js, the open-source [skills](https://github.com/vercel-labs/skills) installer should add it to every coding agent it finds. It collects anonymous usage data. This command has not been tested with this repo yet.
+
+```bash
+npx skills add rp6186030/canadian-tax-sources -g
+```
+
+Or clone the repo and copy the folder yourself:
 
 ```bash
 git clone https://github.com/rp6186030/canadian-tax-sources.git
@@ -33,7 +50,17 @@ mkdir -p ~/.claude/skills
 cp -r canadian-tax-sources/skills/canadian-tax-sources ~/.claude/skills/
 ```
 
-**Other assistants:** paste the text of [SKILL.md](skills/canadian-tax-sources/SKILL.md) into the custom instructions or the start of a chat. The assistant needs web search.
+| Tool | Folder |
+| --- | --- |
+| Claude Code | `~/.claude/skills/` |
+| Codex | `~/.agents/skills/` |
+| Antigravity | `~/.gemini/config/skills/` |
+
+### Check that it loaded
+
+Ask: "What is the most an employee can pay in CPP and CPP2 in 2027?" The answer should be $4,637.00, with canada.ca links.
+
+Uploaded copies do not update themselves. Add the skill again after a new version.
 
 ## Try it
 
