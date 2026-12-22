@@ -73,7 +73,7 @@ Uploaded copies do not update themselves. Add the skill again after a new versio
 
 | File | What it is |
 | --- | --- |
-| [tests/questions.md](tests/questions.md) | 28 questions, including stale-page traps, mixed questions, wrong-link traps and questions it should not answer directly |
+| [tests/questions.md](tests/questions.md) | 31 questions, including stale-page traps, mixed questions, wrong-link traps, a two-message question and questions it should not answer directly |
 | [tests/answers.md](tests/answers.md) | Answer key with official links and scoring |
 | [tests/tester-prompt.md](tests/tester-prompt.md) | Prompts for running and marking the test with any AI |
 
@@ -82,7 +82,7 @@ No scores are published yet.
 ## Known limits
 
 - The source restriction is an instruction to the AI, not a technical block. Check the links.
-- It uses government guidance, not legislation or case law. Grey areas need the statute.
+- It uses government guidance and tax treaty text, not legislation or case law. Grey areas need the statute.
 - Coverage is thinner for the Atlantic provinces and the territories. Searches there often return budgets and reports instead of tax guides.
 - The answer key was checked on December 22, 2026 and will go out of date.
 
@@ -103,6 +103,13 @@ No scores are published yet.
 - Added status labels for batch answers, so a missing fact cannot be called verified
 - Stopped section numbers, technical interpretations and cases being cited from memory
 - Added test questions 26 to 28, and told the marker to open every link
+
+**Later the same day**, after a 214-scenario review of the version before that audit. It was one self-marked session, and most scenarios had no answer key, so it gives no accuracy rate.
+
+- Allowed Finance Canada's treaty pages, for treaty text only
+- Added steps for finding older forms and guides
+- Requires the source to match the taxpayer, tax and event, and inferences to be labelled
+- Added test questions 29 to 31
 
 ## Found a mistake?
 

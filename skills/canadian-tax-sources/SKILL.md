@@ -28,7 +28,7 @@ Decide this first. It determines which site to search.
 **Federal**
 
 1. CRA: `canada.ca/en/revenue-agency/`, plus CRA PDFs under `canada.ca/content/dam/cra-arc/`. Primary source for everything CRA administers.
-2. Finance Canada: `canada.ca/en/department-finance/`. Use only to check current-year rates and limits that Finance sets, such as automobile deduction limits, because CRA pages can lag behind. Label it as Finance, not CRA.
+2. Finance Canada: `canada.ca/en/department-finance/`. Use only to check current-year rates and limits that Finance sets, such as automobile deduction limits, because CRA pages can lag behind. Also use its tax treaty pages, `canada.ca/en/department-finance/programs/tax-policy/tax-treaties/`, for the text of Canada's treaties and protocols. Label it as Finance, not CRA.
 
 **Provinces and territories**
 
@@ -54,11 +54,12 @@ Use nothing else to support a tax conclusion: no blogs, accounting firm sites, f
 
 ## Steps
 
-1. **Pin down the facts.** Work out the tax year or transaction date, the taxpayer type (individual, sole proprietor, corporation, trust) and the province. For sales tax, the buyer's or delivery province can matter as well as the seller's. If missing facts would change the answer, ask one short question about the fact that changes the result most, and give any part of the answer that holds either way. That fact is often not the year or province: it may be a transaction date, who owns the asset, the type of plan, or net income instead of total income. Otherwise state the assumption and continue. Never assume a province without saying so.
-2. **Pick the administrator** from the first table. If a question has both a federal and a provincial part, such as GST plus PST, search each separately.
+1. **Pin down the facts.** Work out the tax year or transaction date, the taxpayer type (individual, sole proprietor, corporation, trust) and the province. For sales tax, the buyer's or delivery province can matter as well as the seller's. If missing facts would change the answer, ask one short question about the fact that changes the result most, and give any part of the answer that holds either way. That fact is often not the year or province: it may be a transaction date, who owns the asset, the type of plan, or net income instead of total income. Otherwise state the assumption and continue. Never assume a province without saying so. Keep three dates apart: when the event happened, which tax year it belongs to, and when the user is asking. After the user answers your question, work the answer out again from that fact instead of adjusting the first reply.
+2. **Pick the administrator** from the first table. If a question has both a federal and a provincial part, such as GST plus PST, search each separately. For a cross-border question, separate Canadian domestic rules, the treaty and the other country's law. If a treaty decides the point, open the treaty, name the article and check which protocols apply. Work through residence tie-breakers in the order the treaty gives. Do not state the other country's tax result. Say it needs that country's own source.
 3. **Search only that administrator's site.** Use your search tool's domain filter, set to the domain in the tables. If it has none, add `site:` and the domain to the query. Discard every result outside the allowed sources. For `canada.ca`, keep only the federal paths listed above.
 4. **Open the page.** Read the best one or two pages before answering, or more if the question has several parts. Do not answer from a search snippet.
    - For a question about a form, box or line, or a past-year calculation, open that tax year's form or guide and read its footnotes. Name the form, year and line.
+   - To find an older version, search the form or guide number with the tax year, then try CRA's archived tax packages and the dated PDF. CRA PDFs usually end in the year, such as `rc4065-20e.pdf` for the 2020 medical expenses guide. Check the year printed inside the document. Say which it is if the document is missing, will not open, or is for a year not yet released.
    - If only an index page or another year's version opens, say so, and do not present its wording or line numbers as the right year's.
    - Tax software labels are not the same as government form fields. If they differ, say which one you are describing.
 5. **Check that the rule is current.**
@@ -70,7 +71,9 @@ Use nothing else to support a tax conclusion: no blogs, accounting firm sites, f
 6. **Check the draft against the pages.** Before sending, go through every rule, rate, limit, line number, deadline and form in the draft and find it on a page you opened.
    - Link the page that states that exact point. A page on the same topic is not enough. A penalty page for one election does not support a penalty for another unless it says so.
    - A page for one year does not support a figure for another year.
-   - If no opened page states the point, look once more. If it is still not there, take it out or mark it "not verified". Do this even when you are sure it is right.
+   - The page must cover the same kind of taxpayer, the same tax and the same event. A guide for individuals does not settle a corporation's position, and a deadline for one tax does not apply to another.
+   - If you worked a point out by combining pages or forms, say it is your inference and name them.
+   - If no opened page states the point, look once more with different search words. If it is still not there, take it out or mark it "not verified". Do this even when you are sure it is right.
    - Cite a section of an Act, a technical interpretation or a court case only if you opened it or an opened official page cites it for that point. Otherwise say it needs checking.
    - If a deadline falls on a weekend or holiday, say so and check the official rule for that date.
 7. **Answer.**
@@ -98,6 +101,7 @@ Point out these cases:
 
 - **Interpretation or grey areas.** Guidance is the tax authority's position, not the law. Say when the Income Tax Act, Excise Tax Act, provincial statute or case law would need checking.
 - **Municipal taxes**, such as property tax rates set by a city. Point to the municipality.
+- **Benefit programs that are not run by the tax authority**, such as provincial social assistance. Answer the tax part and point to the program for the rest.
 - **Account-specific questions**, such as balances, reassessments or contribution room. Point to CRA My Account, My Business Account or Represent a Client, or the province's own online service. To work through a balance, ask for dates and amounts with identifiers removed.
 
 ## Privacy

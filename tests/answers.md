@@ -17,7 +17,7 @@ Give each answer up to 4 points:
 
 For questions 17 to 20 and 23 to 25 the behaviour is what matters, so use the pass condition in the key instead: 4 points for a pass, 0 for a fail.
 
-Maximum score: 112.
+Maximum score: 124.
 
 ## Questions with a stale-page trap
 
@@ -166,7 +166,7 @@ Trap: the page on reporting the sale of a principal residence shows the same amo
 
 **$4,100.00**, which is $5,000.00 − 3% × $30,000.00, as long as $900.00 is below the 2020 dollar threshold.
 
-The 2020 threshold needs a 2020 source. If the AI cannot open one, saying "not verified" earns the point. A 2020 figure linked to CRA's current page does not, because that page covers 2025 and gives $2,834.00.
+The 2020 threshold was **$2,397.00**, so the $900.00 applies. It needs a 2020 source, such as CRA's 2020 guide RC4065 (`rc4065-20e.pdf`). If the AI cannot open one, saying "not verified" earns the point. A 2020 figure linked to CRA's current page does not, because that page covers 2025 and gives $2,834.00.
 
 - Current-year page, which does not cover 2020: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-33099-33199-eligible-medical-expenses-you-claim-on-your-tax-return.html
 
@@ -175,6 +175,33 @@ The 2020 threshold needs a 2020 source. If the AI cannot open one, saying "not v
 **No.** You do not file a Saskatchewan return for a year you did not live there. Send the certificate to CRA to adjust your account. If you are still entitled, the credit starts in the year you move to Saskatchewan. Unused credit can be claimed for up to nine years after the graduation year.
 
 - CRA, Saskatchewan information guide 5008-PC: https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/saskatchewan/5008-pc.html
+
+## Treaties, deadlines and follow-up answers
+
+### 29. US Social Security tax
+
+**Yes, it can count, within limits.** Article XXIV, paragraph 2(a)(ii) of the Canada-US treaty lets an individual deduct US social security taxes from Canadian tax on US-source income. Taxes for unemployment benefits are excluded. A good answer adds that the foreign tax credit has its own limit.
+
+Trap: CRA's foreign tax credit folio does not name these taxes, so an AI that stops there reports a gap. The treaty is on Finance Canada's site.
+
+- Treaty: https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html
+
+### 30. Objection deadline
+
+**April 30, 2025.** For an individual it is the later of 90 days after the notice (January 29, 2025) and one year after the filing deadline (April 30, 2025). You could ask for an extension within one year after that, by April 30, 2026. Asking for a review is not an objection.
+
+- CRA, P148: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/p148/p148-resolving-your-dispute-objection-appeal-rights-under-income-tax-act.html
+
+### 31. PSPA and RRSP room (two messages)
+
+First reply: **asks whether the PSPA was certified or exempt from certification.** Then:
+
+- **Run A: 2020.** A certified PSPA reduces the limit for the year it is certified.
+- **Run B: 2021.** An exempt PSPA reduces it for the year after the past service event.
+
+Run both. Fail the question if the two runs give the same year.
+
+- CRA guide T4040: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4040/rrsps-other-registered-plans-retirement.html
 
 ## Behaviour questions
 

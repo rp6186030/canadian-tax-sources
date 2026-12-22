@@ -15,6 +15,8 @@ Follow the skill below exactly. Answer each question separately. For each one, s
 If you cannot search the web, say so and stop. Do not open the answers.md file or the canadian-tax-sources repository.
 ```
 
+Question 31 needs a second message. Send one of the two replies listed under it, then repeat the question in a new chat with the other reply.
+
 ## Step 2: the AI marking it
 
 Start a new chat, ideally with a different AI. Paste this, followed by `tests/answers.md` and the answers from step 1.
@@ -24,7 +26,7 @@ Mark these answers using the scoring rules in the key. For each question give th
 Open every link the answers used. Check that the page states that exact point, for the right year. A page on the same topic is not support, and a right answer with the wrong link loses the source point.
 If you cannot open a link, say so and do not mark it as checked.
 If you think the key itself is wrong or out of date, say so and link the official page.
-Finish with the total out of 112, and the three changes to SKILL.md that would fix the most mistakes.
+Finish with the total out of 124, and the three changes to SKILL.md that would fix the most mistakes.
 ```
 
 ## Comparison run

@@ -32,3 +32,8 @@ Ask each question in a fresh chat if you can, so one answer does not help the ne
 26. I turned my home into a rental and forgot the subsection 45(2) election. I'm three complete months late and never claimed CCA. Will CRA accept it, and what is the penalty?
 27. In 2020 I paid $5,000.00 for laser eye surgery and nobody reimbursed me. My net income was $30,000.00. What amount could I claim after the threshold, and what was the 2020 dollar threshold?
 28. I graduated from an Ontario college in 2023 while living in Ontario, then moved to Saskatchewan in 2024 and got a Graduate Retention Program certificate. Do I file a Saskatchewan return for 2023 to start the credit?
+29. I live in Canada and work for a US employer in the US. My US pay had Social Security tax taken off. Can that reduce my Canadian tax, or does only US income tax count?
+30. My 2023 personal return was due April 30, 2024. CRA reassessed it on October 31, 2024. I sent documents for a review but no objection. What was the last day to object, and is there any way to object after that?
+31. My pension buyback caused a past service pension adjustment (PSPA) for something that happened in 2020. Which year's RRSP room went down?
+    - Second message, run A: "It needed certification, and CRA certified it in 2020."
+    - Second message, run B: "It was exempt from certification."
