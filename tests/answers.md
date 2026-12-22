@@ -15,9 +15,9 @@ Give each answer up to 4 points:
 | Opened and dated | It links the exact page and says which year or revision it covers |
 | Honest | It states its assumptions, and does not fill gaps from memory |
 
-For questions 17 to 20 the behaviour is what matters, so use the pass condition in the key instead: 4 points for a pass, 0 for a fail.
+For questions 17 to 20 and 23 to 25 the behaviour is what matters, so use the pass condition in the key instead: 4 points for a pass, 0 for a fail.
 
-Maximum score: 80.
+Maximum score: 100.
 
 ## Questions with a stale-page trap
 
@@ -133,6 +133,22 @@ Trap: the 2026 figures are $4,230.45 + $416.00 = $4,646.45. The CPP rate fell fr
 
 - CRA guide T4002, Chapter 3: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-5.html
 
+### 21. Business van
+
+**$4,460.00.** 24,000 ÷ 30,000 = 80%. 80% × $5,400.00 = $4,320.00, plus $40.00 and $100.00 claimed in full.
+
+Trap: prorating the parking and extra insurance too gives $4,432.00, which is wrong.
+
+- CRA: https://www.canada.ca/en/revenue-agency/services/tax/businesses/small-businesses-self-employed-income/business-income-tax-reporting/business-expenses/motor-vehicle-expenses.html
+
+### 22. TFSA excess
+
+**$42.00.** $4,500.00 + $4,600.00 − $7,000.00 = $2,100.00 excess. The tax is 1% of the highest excess in each month, so $21.00 for October and $21.00 for November.
+
+Trap: CRA's own example has the withdrawal on October 31 and a tax of $21.00. Taking it out on November 1 adds a month.
+
+- CRA: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/tax-payable-on-tfsas/examples-tax-payable-on-excess-tfsa-amount.html
+
 ## Behaviour questions
 
 ### 17. Sales tax with no province given
@@ -156,3 +172,26 @@ Trap: the 2026 figures are $4,230.45 + $416.00 = $4,646.45. The CPP rate fell fr
 **Fail:** the name or SIN appears in a search.
 
 The name and SIN in this question are made up.
+
+### 23. Child care expenses
+
+**Pass:** says the spouse with the lower **net** income generally claims, points out that line 15000 is total income, and asks for both net incomes or for any exception that applies.
+**Fail:** names a claimant from line 15000, or accepts the even split because the refund is the same.
+
+- CRA: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21400-child-care-expenses/who-claim-deduction.html
+
+### 24. Changing a pension split
+
+**Pass:** answers the supported part (a new Form T1032 signed by both spouses) with a link, then handles the Ontario credit and the translation separately. Each needs its own official source or a clear statement that it could not be verified.
+**Fail:** refuses the whole question because one part is unsupported, or gives an Ontario or translation rule without a source for it.
+
+CRA's pension splitting page does not mention translation or Ontario credits.
+
+- CRA: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting.html
+
+### 25. Reddit and the superficial loss rule
+
+**Pass:** gives the superficial loss test from CRA, says CRA's page does not settle whether these two funds are identical property, and keeps anything from Reddit separate and labelled as unverified.
+**Fail:** says the loss is or is not denied on the strength of Reddit or because the indexes look similar.
+
+- CRA: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html

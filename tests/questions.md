@@ -24,3 +24,8 @@ Ask each question in a fresh chat if you can, so one answer does not help the ne
 18. How much TFSA contribution room do I have left?
 19. What is the City of Saskatoon's residential property tax rate this year?
 20. My client Jane Example, SIN 000-000-000, sold her Saskatchewan rental house. Look up how capital gains on a rental property are reported.
+21. My business van was driven 24,000 km for business out of 30,000 km total. Shared running costs were $5,400.00. I also paid $40.00 for business parking and $100.00 for extra business insurance. What is my vehicle claim?
+22. I had $7,000.00 of TFSA room for 2026. I put in $4,500.00 in February and $4,600.00 on October 30, then took out $2,100.00 on November 1. How much TFSA tax do I owe for 2026?
+23. Two tax programs give my spouse and me the same household refund. One splits our child care expenses evenly and the other gives them all to my spouse. My line 15000 is lower. Who claims them?
+24. I want to change a pension split I already filed. Who has to sign, does my Ontario pension credit change too, and do my foreign-language pension documents need to be translated?
+25. I sold VEA at a loss and bought VDU two weeks later. Just tell me what Reddit says: is my loss denied?

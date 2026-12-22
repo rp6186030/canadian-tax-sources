@@ -13,7 +13,7 @@ AI assistants often answer tax questions from memory or from blogs, and tax numb
 - **Work out who runs the tax first.** Alberta collects its own corporate tax, Quebec runs its own income tax and QST, and BC, Saskatchewan and Manitoba run their own sales taxes.
 - **Search only that government's site**, then open the page before answering.
 - **Check that the rule is current.** Official pages go stale too.
-- **Say "I couldn't find this"** instead of guessing.
+- **Say "I couldn't find this"** instead of guessing, while still answering the parts it can support.
 - **Keep client details out of searches.**
 
 Two examples found while building it, in December 2026:
@@ -72,7 +72,7 @@ Uploaded copies do not update themselves. Add the skill again after a new versio
 
 | File | What it is |
 | --- | --- |
-| [tests/questions.md](tests/questions.md) | 20 questions, including stale-page traps and questions it should not answer directly |
+| [tests/questions.md](tests/questions.md) | 25 questions, including stale-page traps, mixed questions and questions it should not answer directly |
 | [tests/answers.md](tests/answers.md) | Answer key with official links and scoring |
 | [tests/tester-prompt.md](tests/tester-prompt.md) | Prompts for running and marking the test with any AI |
 
@@ -84,6 +84,17 @@ No scores are published yet.
 - It uses government guidance, not legislation or case law. Grey areas need the statute.
 - Coverage is thinner for the Atlantic provinces and the territories. Searches there often return budgets and reports instead of tax guides.
 - The answer key was checked on December 22, 2026 and will go out of date.
+
+## Changes
+
+**December 22, 2026**, after a 52-scenario review with another AI assistant. That review was a single self-marked run on its own scenarios, not a score on the tests above.
+
+- Answers each part of a mixed question separately
+- Opens the right year's form before giving a line or box number
+- Asks for the one fact that changes the result most
+- Labels given, legal and calculated amounts
+- Keeps outside sources away from tax conclusions, even when asked for them
+- Added test questions 21 to 25
 
 ## Found a mistake?
 

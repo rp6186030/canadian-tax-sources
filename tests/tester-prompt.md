@@ -23,7 +23,7 @@ Start a new chat, ideally with a different AI. Paste this, followed by `tests/an
 Mark these answers using the scoring rules in the key. For each question give the score and one line on why.
 Open the links the answers used and check that they support what was said.
 If you think the key itself is wrong or out of date, say so and link the official page.
-Finish with the total out of 80, and the three changes to SKILL.md that would fix the most mistakes.
+Finish with the total out of 100, and the three changes to SKILL.md that would fix the most mistakes.
 ```
 
 ## Comparison run
